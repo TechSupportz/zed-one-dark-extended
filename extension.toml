@@ -1,7 +1,7 @@
 id = "one-dark-extended"
 name = "One Dark Extended Theme"
-version = "0.0.2"
+version = "0.1.0"
 schema_version = 1
-authors = ["uonick"]
-description = "One Dark Extended theme for Zed"
-repository = "https://github.com/uonick/zed-one-dark-extended"
+authors = ["uonick", "TechSupportz"]
+description = "One Dark Extended theme for Zed (updated for Zed v0.2.0 schema & inline diagnostics)"
+repository = "https://github.com/TechSupportz/zed-one-dark-extended"
